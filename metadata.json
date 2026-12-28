@@ -1,0 +1,6 @@
+{
+  "name": "แก้ไขปัญหาน้ำท่วมขังบนถนนเมื่อฝนตกหนัก",
+  "description": "เกมจำลอง 3D เชิงวิศวกรรมระบายน้ำและป้องกันน้ำท่วมขังบนถนน 4 เลน โดย นายทัศนัย ทองโยง",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
